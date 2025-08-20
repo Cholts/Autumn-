@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autumn McIntyre | Author</title>
+    <style>
+        body {
+            font-family: 'Lora', serif;
+            margin: 0;
+            background-color: #FEF9F8; /* A very light, warm off-white */
+            color: #4A4A4A;
+            line-height: 1.7;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2em;
+        }
+        header {
+            background-color: #FD9E8D; /* Mona Lisa Pink */
+            color: #FFFFFF;
+            padding: 3em 1em;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5em;
+            font-weight: 700;
+        }
+        header p {
+            margin: 0.5em 0 0;
+            font-size: 1.3em;
+            font-family: 'Montserrat', sans-serif;
+        }
+        nav {
+            position: sticky;
+            top: 0;
+            background-color: #54513A; /* Moss Green for contrast */
+            display: flex;
+            justify-content: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            z-index: 1000;
+        }
+        nav a {
+            color: #FFFFFF;
+            padding: 16px 22px;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9em;
+            transition: background-color 0.3s;
+        }
+        nav a:hover {
+            background-color: #E78B2D; /* Marigold for hover */
+        }
+        .section {
+            padding: 3em 0;
+            border-bottom: 1px solid #F0F0F0;
+        }
+        .section:last-of-type {
+            border-bottom: none;
+        }
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5em;
+            color: #FD9E8D; /* Mona Lisa Pink */
+            text-align: center;
+            margin-bottom: 1em;
+        }
+        .book-entry {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 2em;
+            text-align: center;
+        }
+        @media (min-width: 768px) {
+            .book-entry {
+                flex-direction: row;
+                text-align: left;
+            }
+        }
+        .book-cover {
+            width: 150px;
+            flex-shrink: 0;
+            height: auto;
+            box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+            border-radius: 4px;
+        }
+        .social-links a {
+            color: #E78B2D;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+        .social-links a:hover {
+            text-decoration: underline;
+        }
+        .video-placeholder {
+            width: 100%;
+            height: 450px;
+            background-color: #FDEEEB; /* Lighter pink */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-radius: 8px;
+            margin-top: 2em;
+            text-align: center;
+            color: #B5A19D;
+        }
+        footer {
+            text-align: center;
+            padding: 2.5em;
+            background-color: #FD9E8D; /* Mona Lisa Pink */
+            color: #FFFFFF;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .filler-text {
+            color: #777;
+            font-style: italic;
+        }
+        a {
+            color: #E78B2D; /* Marigold */
+        }
+        a:hover {
+            color: #FD9E8D; /* Mona Lisa Pink */
+        }
+    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <h1>Autumn McIntyre</h1>
+        <p>Writer of Fantastical and Real Worlds</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#writing">Writing</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        
+        <!-- HOME SECTION -->
+        <div id="home" class="section">
+            <h2>Welcome</h2>
+            <p>Welcome to my corner of the internet! I'm Autumn, a writer fascinated by the stories that connect us, whether they're found in far-off fantasy worlds or in the quiet moments of everyday life. This is a place to explore my published works, learn about what's coming next, and get a glimpse into my creative process. </p>
+            <p class="filler-text">Blah blah blah filler stuff. I'm so glad you're here to join me on this journey. Literature has always been my greatest passion, and creating this website is a wonderful new chapter. I hope you'll find something here that sparks your imagination and makes you feel at home. Please, have a look around!</p>
+            <div class="video-placeholder">
+                <div>
+                    <h3>[ Future Video Introduction Area ]</h3>
+                    <p>A personal welcome message will be here soon!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- ABOUT SECTION -->
+        <div id="about" class="section">
+            <h2>About Me</h2>
+            <p>I am a writer, advocate, and lifelong learner with a degree in English Writing, Literature, and Publishing from The American University of Rome. My time in the eternal city instilled in me a deep appreciation for history, art, and the enduring power of a well-told story. Now, as the Public Affairs Organizer for Planned Parenthood New Hampshire, I use my storytelling skills to advocate for social change and community empowerment.</p>
+            <p class="filler-text">Blah blah blah filler stuff about my personal philosophy. I believe that stories are the most powerful tool we have for fostering empathy and understanding. They allow us to walk in shoes that are not our own and see the world from a different perspective. This belief is the guiding star for both my creative writing and my advocacy work. It's all connected by the thread of human experience.</p>
+            <p class="filler-text">Blah blah blah more filler stuff. When I'm not writing or organizing, you can probably find me with my nose in a book, exploring the beautiful landscapes of New England, or attempting a new recipe in the kitchen. I'm a firm believer in the importance of curiosity and am always looking for new things to learn and new adventures to embark on.</p>
+        </div>
+
+        <!-- WRITING SECTION -->
+        <div id="writing" class="section">
+            <h2>My Work</h2>
+            
+            <h3>Books</h3>
+            <div class="book-entry">
+                <a href="https://www.amazon.com/Element-Keepers-Triskele-Autumn-McIntyre-ebook/dp/B01NAE83UN?ref_=ast_author_mpb" target="_blank"><img src="https://m.media-amazon.com/images/I/51B6S2Z2YJL.jpg" alt="The Element Keepers: Triskele Cover" class="book-cover"></a>
+                <div>
+                    <h4>The Element Keepers: Triskele</h4>
+                    <p>My debut fantasy novel introduces a world hidden within our own, where magic is real and a new generation must rise to protect it. Follow the journey of characters who discover their elemental powers and the heavy responsibility that comes with them.</p>
+                    <a href="https://www.amazon.com/Element-Keepers-Triskele-Autumn-McIntyre-ebook/dp/B01NAE83UN?ref_=ast_author_mpb" target="_blank"><strong>Available on Amazon</strong></a>
+                </div>
+            </div>
+
+            <div class="book-entry">
+                <!-- Placeholder for upcoming book -->
+                <div class="book-cover" style="background-color: #FDEEEB; display: flex; align-items: center; justify-content: center; text-align: center; color: #B5A19D; font-family: 'Montserrat', sans-serif;">Coming Soon</div>
+                <div>
+                    <h4>Upcoming YA Novel</h4>
+                    <p class="filler-text">Blah blah blah filler stuff. I am thrilled to be deep in the world of my next project, a Young Adult novel that explores themes of identity, courage, and finding your place in the world. More details, including the title, cover, and release date, will be revealed soon. Please check back for updates!</p>
+                </div>
+            </div>
+
+            <h3 style="text-align: center; margin-top: 3em;">Published Short Stories & Essays</h3>
+            <h4>Remus Edition 1 (Spring 2022)</h4>
+            <ul>
+                <li><strong>Page 38:</strong> A personal, nonfiction essay about my mother and the lessons she taught me.</li>
+                <li><strong>Page 76:</strong> A gripping thriller short story designed to keep you on the edge of your seat.</li>
+            </ul>
+            <h4>Remus Edition 2</h4>
+            <ul>
+                <li><strong>Page 85:</strong> The first chapter of my capstone project—a biography of my grandfather's life growing up in 20th century China.</li>
+            </ul>
+            <h4>Overachiever Magazine</h4>
+            <ul>
+                <li>An intimate nonfiction essay detailing my experience growing up with a speech impediment.</li>
+            </ul>
+        </div>
+
+        <!-- CONTACT SECTION -->
+        <div id="contact" class="section">
+            <h2>Get in Touch</h2>
+            <p style="text-align: center;">I'd love to hear from you! For professional inquiries, speaking engagements, or just to say hello, please use the email address below. You can also connect with me on social media.</p>
+            <p style="text-align: center; font-size: 1.2em;"><strong>Email:</strong> <a href="mailto:autumnmariewrites@gmail.com">autumnmariewrites@gmail.com</a></p>
+            <div class="social-links" style="text-align: center; margin-top: 1.5em;">
+                <a href="https://www.linkedin.com/in/autumnmcintyre/" target="_blank">LinkedIn</a>
+                <!-- Future social links can be added here -->
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Autumn McIntyre. All Rights Reserved. Website by Charles.</p>
+    </footer>
+
+</body>
+</html>
